@@ -12,11 +12,11 @@ local UniqueHub
 if typeof(loadfile) == "function" and typeof(isfile) == "function" and isfile("UniqueHubUI.lua") then
     UniqueHub = loadfile("UniqueHubUI.lua")()
 else
-    local mod = script.Parent and script.Parent:FindFirstChild("UniqueHubUI")
+    local mod = script and script.Parent and script.Parent:FindFirstChild("UniqueHubUI")
     if mod then
         UniqueHub = require(mod)
     else
-        error("UniqueHubUI.lua not found. Put UniqueHubUI.lua in executor workspace or use loadstring(game:HttpGet(...))().")
+        UniqueHub = loadstring(game:HttpGet("https://raw.githubusercontent.com/bxnqtlezn3l/Un1qu3-UI/main/UniqueHubUI.lua"))()
     end
 end
 
@@ -35,7 +35,7 @@ local Window = UniqueHub:CreateWindow({
         Invite = "https://discord.gg/uniquehub",
     },
     Logo = nil,       -- nil = auto-loads embedded Unique Hub Logo (Untitled-4.png)
-    HomeBanner = "https://th01.web2u.xyz/pic/uploads/20261206_045307_1a657326.png",
+    HomeBanner = "https://raw.githubusercontent.com/bxnqtlezn3l/Un1qu3-UI/main/assets/banner.png",
     Theme = "UniquePink",
     ToggleKey = Enum.KeyCode.RightControl,
     Folder = "UniqueHub",

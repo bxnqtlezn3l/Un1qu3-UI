@@ -206,7 +206,10 @@ end
 -- ============================================================================
 -- 1.5 CUSTOM TYPOGRAPHY ENGINE (EN: OUTFIT | TH: LINE SEED SANS TH)
 -- ============================================================================
-local OUTFIT_OFFICIAL_RAW = "https://raw.githubusercontent.com/Outfitio/Outfit-Fonts/main/fonts/ttf/"
+local REPO_RAW_BASE       = "https://raw.githubusercontent.com/bxnqtlezn3l/Un1qu3-UI/main/"
+local OUTFIT_OFFICIAL_RAW = REPO_RAW_BASE .. "assets/fonts/Outfit/"
+local LINESEED_TH_RAW     = REPO_RAW_BASE .. "assets/fonts/LINESeedSansTH/App/"
+local ETHNOCENTRIC_RAW    = REPO_RAW_BASE .. "assets/fonts/Ethnocentric/"
 
 local OUTFIT_FACES = {
     { name = "Regular",   weight = 400, file = "Outfit-Regular.ttf",   url = OUTFIT_OFFICIAL_RAW .. "Outfit-Regular.ttf" },
@@ -218,18 +221,18 @@ local OUTFIT_FACES = {
 }
 
 local LINESEED_TH_FACES = {
-    { name = "Regular",   weight = 400, file = "LINESeedSansTH_A_Rg.ttf" },
-    { name = "Medium",    weight = 500, file = "LINESeedSansTH_A_Rg.ttf" },
-    { name = "SemiBold",  weight = 600, file = "LINESeedSansTH_A_Bd.ttf" },
-    { name = "Bold",      weight = 700, file = "LINESeedSansTH_A_Bd.ttf" },
-    { name = "ExtraBold", weight = 800, file = "LINESeedSansTH_A_XBd.ttf" },
-    { name = "Heavy",     weight = 900, file = "LINESeedSansTH_A_He.ttf" },
+    { name = "Regular",   weight = 400, file = "LINESeedSansTH_A_Rg.ttf",  url = LINESEED_TH_RAW .. "LINESeedSansTH_A_Rg.ttf" },
+    { name = "Medium",    weight = 500, file = "LINESeedSansTH_A_Rg.ttf",  url = LINESEED_TH_RAW .. "LINESeedSansTH_A_Rg.ttf" },
+    { name = "SemiBold",  weight = 600, file = "LINESeedSansTH_A_Bd.ttf",  url = LINESEED_TH_RAW .. "LINESeedSansTH_A_Bd.ttf" },
+    { name = "Bold",      weight = 700, file = "LINESeedSansTH_A_Bd.ttf",  url = LINESEED_TH_RAW .. "LINESeedSansTH_A_Bd.ttf" },
+    { name = "ExtraBold", weight = 800, file = "LINESeedSansTH_A_XBd.ttf", url = LINESEED_TH_RAW .. "LINESeedSansTH_A_XBd.ttf" },
+    { name = "Heavy",     weight = 900, file = "LINESeedSansTH_A_He.ttf",  url = LINESEED_TH_RAW .. "LINESeedSansTH_A_He.ttf" },
 }
 
 local ETHNOCENTRIC_FACES = {
-    { name = "Regular", weight = 400, file = "Ethnocentric.otf" },
-    { name = "Bold",    weight = 700, file = "Ethnocentric.otf" },
-    { name = "Heavy",   weight = 900, file = "Ethnocentric.otf" },
+    { name = "Regular", weight = 400, file = "Ethnocentric.otf", url = ETHNOCENTRIC_RAW .. "Ethnocentric.otf" },
+    { name = "Bold",    weight = 700, file = "Ethnocentric.otf", url = ETHNOCENTRIC_RAW .. "Ethnocentric.otf" },
+    { name = "Heavy",   weight = 900, file = "Ethnocentric.otf", url = ETHNOCENTRIC_RAW .. "Ethnocentric.otf" },
 }
 
 local ENUM_TO_WEIGHT = {
